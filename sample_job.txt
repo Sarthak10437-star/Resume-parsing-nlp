@@ -1,0 +1,2 @@
+We are hiring a junior NLP engineer with Python, machine learning, NLP,
+scikit-learn, SQL, Docker and AWS. Good communication is required.

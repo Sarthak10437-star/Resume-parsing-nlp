@@ -1,0 +1,15 @@
+Priya Sharma
+priya.sharma@example.com | +91 98765 43210
+
+Education
+B.Tech Computer Science, Example Institute of Technology, 2023-2027, CGPA 8.4
+
+Technical Skills
+Python, C++, SQL, Machine Learning, NLP, Pandas, scikit-learn, Git
+
+Projects
+Spam classifier using Naive Bayes and TF-IDF
+Library management system using Flask and MySQL
+
+Internships
+Data analysis intern, Example Analytics, summer 2026
